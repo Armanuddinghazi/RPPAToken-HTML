@@ -1,0 +1,18 @@
+<svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame">
+<path id="Vector" d="M20.25 6V4.5C20.25 4.30108 20.1709 4.11032 20.0303 3.96967C19.8897 3.82902 19.6989 3.75 19.5 3.75H4.5C4.30108 3.75 4.11032 3.82902 3.96967 3.96967C3.82902 4.11032 3.75 4.30108 3.75 4.5V25.5C3.75 25.6989 3.82902 25.8897 3.96967 26.0303C4.11032 26.1709 4.30108 26.25 4.5 26.25H19.5C19.6989 26.25 19.8897 26.1709 20.0303 26.0303C20.1709 25.8897 20.25 25.6989 20.25 25.5V15" fill="url(#paint0_linear_1_390)" fill-opacity="0.24"/>
+<path id="Vector_2" d="M20.25 6V4.5C20.25 4.30109 20.1709 4.11032 20.0303 3.96967C19.8897 3.82902 19.6989 3.75 19.5 3.75H4.5C4.30109 3.75 4.11032 3.82902 3.96967 3.96967C3.82902 4.11032 3.75 4.30109 3.75 4.5V25.5C3.75 25.6989 3.82902 25.8897 3.96967 26.0303C4.11032 26.1709 4.30109 26.25 4.5 26.25H19.5C19.6989 26.25 19.8897 26.1709 20.0303 26.0303C20.1709 25.8897 20.25 25.6989 20.25 25.5V15" stroke="white" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_3" d="M3.75 24C3.75 24.5967 3.98705 25.169 4.40901 25.591C4.83097 26.0129 5.40326 26.25 6 26.25H18C18.5967 26.25 19.169 26.0129 19.591 25.591C20.0129 25.169 20.25 24.5967 20.25 24V23.25H3.75V24Z" fill="white" stroke="white" stroke-width="0.75"/>
+<path id="Vector_4" d="M7.5 19.5V18H16.5V19.5H7.5Z" fill="white" stroke="white" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_5" opacity="0.4" d="M7.5 15H16.5" stroke="white" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_6" d="M18 10.5H25.5" stroke="white" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_7" d="M26.25 10.5L23.25 8.25V12.75L26.25 10.5Z" fill="white" stroke="white" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_8" fill-rule="evenodd" clip-rule="evenodd" d="M10.6875 24.75C10.6875 24.4394 10.9394 24.1875 11.25 24.1875H12.75C13.0607 24.1875 13.3125 24.4394 13.3125 24.75C13.3125 25.0606 13.0607 25.3125 12.75 25.3125H11.25C10.9394 25.3125 10.6875 25.0606 10.6875 24.75Z" fill="#080624"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_1_390" x1="12" y1="3.75" x2="12" y2="26.25" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+</defs>
+</svg>

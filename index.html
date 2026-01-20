@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPPAToken</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/font.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/app.css" />
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+  </head>
+  <body>
+    <div class="page animated">
+      <!-- Header section start  -->
+      <header class="rd-navbar-wrap">
+        <nav class="rd-navbar rd-navbar-original rd-navbar-fullwidth">
+          <div class="navbar-container">
+            <div class="navbar-cell">
+              <div class="navbar-panel">
+                <button class="navbar-switch"></button>
+                <div class="navbar-logo">
+                  <a href="#" class="navbar-logo-link" to="/">
+                    <img
+                      class="navbar-logo-default"
+                      src="assets/img/rppatoken-logo.png"
+                      alt="RPPAToken"
+                      loading="lazy"
+                    />
+                    <img
+                      class="nav-logo"
+                      src="assets/img/rppatoken-logo.png"
+                      alt="RPPAToken"
+                      loading="lazy"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="navbar-spacer"></div>
+            <div class="navbar-cell navbar-sidebar">
+              <ul
+                class="navbar-navigation rd-navbar-nav mobile-menunav fullpage-navigation"
+              >
+                <li
+                  class="navbar-navigation-root-item active rd-navbar--has-dropdown rd-navbar-submenu"
+                >
+                  <a class="navbar-navigation-root-link" href="#home">
+                    Home
+                    <span class="text-white fw-bold"
+                      ><i class="bi bi-chevron-down"></i
+                    ></span>
+                  </a>
+                  <span class="rd-navbar-submenu-toggle"></span>
+                  <ul class="navbar-navigation-dropdown rd-navbar-dropdown">
+                    <li class="navbar-navigation-dropdown-item active">
+                      <a href="/" class="navbar-navigation-dropdown-link"
+                        >Home</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item">
+                      <a
+                        href="dashboard.html"
+                        class="navbar-navigation-dropdown-link"
+                        >Dashboard</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item">
+                      <a
+                        href="stake.html"
+                        class="navbar-navigation-dropdown-link"
+                        >Stake</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item">
+                      <a
+                        href="longtermstake.html"
+                        class="navbar-navigation-dropdown-link"
+                        >Long Term Stake</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item">
+                      <a
+                        href="bond.html"
+                        class="navbar-navigation-dropdown-link"
+                        >Bond</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item">
+                      <a
+                        href="longtermipbond.html"
+                        class="navbar-navigation-dropdown-link"
+                        >Long-term LP Bond</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item">
+                      <a
+                        href="reward-pool.html"
+                        class="navbar-navigation-dropdown-link"
+                        >Reward Pool</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item">
+                      <a
+                        href="mint.html"
+                        class="navbar-navigation-dropdown-link"
+                        >Mint</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item">
+                      <a
+                        href="swap.html"
+                        class="navbar-navigation-dropdown-link"
+                        >Swap</a
+                      >
+                    </li>
+                  </ul>
+                </li>
+                <li class="navbar-navigation-root-item">
+                  <a class="navbar-navigation-root-link" href="#">
+                    <span class="badge bg-success px-1 rounded-5">Buy</span>
+                  </a>
+                </li>
+              </ul>
+
+              <li
+                class="navbar-navigation-root-item rd-navbar--has-dropdown rd-navbar-submenu"
+                data-menuanchor=""
+              >
+                <a class="icon icon-circle selected-img icon-md icon-style-1" href="#">
+                  <img
+                    src="assets/img/flags/icon-flag1.svg"
+                    width="25"
+                    alt="flag"
+                  />
+                </a>
+                <span class="rd-navbar-submenu-toggle"></span>
+                <ul
+                  class="navbar-navigation-dropdown rd-navbar-dropdown d-block flag-dropdown"
+                >
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag1.svg"
+                        width="25"
+                        alt="flag"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag2.svg"
+                        width="25"
+                        alt="flag 1"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag3.svg"
+                        width="25"
+                        alt="flag 2"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag4.svg"
+                        width="25"
+                        alt="flag 3"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag5.svg"
+                        width="25"
+                        alt="flag 4"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag6.svg"
+                        width="25"
+                        alt="flag 5"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag7.svg"
+                        width="25"
+                        alt="flag 6"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag8.svg"
+                        width="25"
+                        alt="flag 7"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag9.svg"
+                        width="25"
+                        alt="flag 8"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag10.svg"
+                        width="25"
+                        alt="flag 9"
+                      />
+                    </a>
+                  </li>
+                </ul>
+              </li>
+            </div>
+            <div class="navbar-cell">
+              <div class="navbar-subpanel">
+                <div class="navbar-subpanel-item">
+                  <button
+                    class="navbar-button navbar-info-button mdi-dots-vertical"
+                  ></button>
+                  <div class="navbar-info">
+                    <button class="btn btn-sm">Connect Wallet</button>
+                    <!-- <ConnectButton id="connectbtn" class="btn btn-sm" /> -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </header>
+      <!-- Header section end  -->
+
+      <!-- Home section start -->
+      <section class="section home" id="home">
+        <div class="home-overlay"></div>
+        <div
+          class="swiper-container swiper-pagination-minimal swiper-initialized swiper-horizontal swiper-pointer-events swiper-backface-hidden"
+        >
+          <div class="container">
+            <div class="row align-items-center justify-content-center mt_8">
+              <div class="col-md-10 col-lg-12 mt-5">
+                <div class="home-content">
+                  <h1 class="text-center">
+                    Web3 Integrated Financial Ecosystem
+                  </h1>
+                  <div class="offset-xxs">
+                    <p class="home-text text-center">
+                      The DeFi 3.0 protocol based on the algorithmic non-stable
+                      currency RPPA makes the world's first private and
+                      anonymous payment ecosystem
+                    </p>
+                  </div>
+                  <div class="offset-sm text-center">
+                    <button class="btn">Start Using for Free</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="video-wrap">
+            <video autoplay muted loop class="custom-video" poster="">
+              <source src="assets/img/homvideo.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </section>
+      <!-- Home section end -->
+
+      <!-- Rppa box section start  -->
+      <section class="rppabox">
+        <div class="rppa-box-img">
+          <img src="assets/img/background/rppa-bg.png" alt="rppa-img" />
+        </div>
+        <div class="container">
+          <div class="row g-5">
+            <div class="col-lg-6">
+              <div class="rppa-box">
+                <p>Total RPPA Staked</p>
+                <h1>$000,000,000</h1>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="rppa-box">
+                <p>Treasury Balance</p>
+                <h1>$000,000,000</h1>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="rppa-box">
+                <p>Market Value</p>
+                <h1>$000,000,000</h1>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="rppa-box">
+                <p>Current APY</p>
+                <h1>$000,000,000</h1>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Rppa box section end -->
+
+      <!-- Staking section star  -->
+      <section class="stakeing">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="section-title">
+              <h2 class="text-center">How to participates</h2>
+            </div>
+          </div>
+        </div>
+        <div class="RPPA-box-section">
+          <div class="RPPA-stake-img"></div>
+          <div class="container">
+            <div class="row row-10 flex-lg-row-reverse align-items-lg-center">
+              <div class="col-10 col-sm-8 col-lg-6 col-xxl-7 text-center">
+                <img
+                  class="mt-xxl-5"
+                  src="assets/img/background/state.png"
+                  alt=""
+                  width="440"
+                  loading="lazy"
+                />
+              </div>
+              <div class="col-lg-6 col-xxl-5">
+                <h1 class="text-clr">Stakeing</h1>
+                <p class="bigger">
+                  Staking The compound interest APY mechanism will make your
+                  income grow exponentially! The income range is 0.4% every 8
+                  hours, and the blended interest income is received thrice
+                  USDTly. The annualized rate of return is about 7909%. If your
+                  balance on the first day is 1000RPPA, your balance will grow
+                  to about 79144RPPA after one year.
+                </p>
+                <div class="offset-sm text-start">
+                  <button class="btn">Stake</button>
+                </div>
+              </div>
+              <div class="col-lg-12 mb-3">
+                <div class="stake-bottom">
+                  <p>
+                    The Income range is 0.4% every 8 hours. The Annualized
+                    Compound interest income is approximately 7909%.
+                  </p>
+                </div>
+              </div>
+              <hr />
+            </div>
+            <div
+              class="row mb-5 d-flex align-items-center justify-content-center"
+            >
+              <div class="col-lg-8">
+                <div class="table-container">
+                  <table class="stake-table">
+                    <thead>
+                      <tr>
+                        <th>1000 RPPA<br />Time Of Pledge</th>
+                        <th>Income Change<br />(Number Of RPPA)</th>
+                        <th>RPPA Price<br />(1 USDT)</th>
+                        <th>RPPA Price<br />(1 USDT)</th>
+                        <th>RPPA Price<br />(1 USDT)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>30 days</td>
+                        <td>1432</td>
+                        <td>1432 USDT</td>
+                        <td>14320 USDT</td>
+                        <td>143200 USDT</td>
+                      </tr>
+                      <tr>
+                        <td>60 days</td>
+                        <td>2051</td>
+                        <td>2051 USDT</td>
+                        <td>20510 USDT</td>
+                        <td>205100 USDT</td>
+                      </tr>
+                      <tr>
+                        <td>90 days</td>
+                        <td>2938</td>
+                        <td>2938 USDT</td>
+                        <td>29380 USDT</td>
+                        <td>293800 USDT</td>
+                      </tr>
+                      <tr>
+                        <td>180 days</td>
+                        <td>8634</td>
+                        <td>8634 USDT</td>
+                        <td>86340 USDT</td>
+                        <td>863400 USDT</td>
+                      </tr>
+                      <tr>
+                        <td>365 days</td>
+                        <td>79144</td>
+                        <td>79144 USDT</td>
+                        <td>791440 USDT</td>
+                        <td>7914400 USDT</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <hr />
+
+            <div class="row row-10 flex-lg-row-reverse align-items-lg-center">
+              <div class="col-lg-6 col-xxl-5">
+                <h1 class="text-clr">Bond</h1>
+                <p class="bigger">
+                  Bonds are divided into reserve bonds and liquidity bonds. The
+                  treasury serves as the value support for algorithmically
+                  unstable RPPA. When the market value of RPPA increases, and
+                  the treasury value asset support rate decreases, the agreement
+                  will provide a lower discount rate for the sale of reserve
+                  bonds to attract users to purchase reserve bonds, thereby
+                  increasing the RFV of the treasury and issuance of RPPA. When
+                  liquidity is insufficient, and the market value of RPPA
+                  decreases, the Liquidity Bond Agreement sets a lower discount
+                  rate on the sale of liquid bonds to attract users to purchase
+                  bonds through the liquidity contract and mint RPPA. Then,
+                  through the discount rate of the contract algorithm, users can
+                  obtain RPPA that is lower than the current market price, which
+                  will be released to users linearly on the 5th day. The bond
+                  discount rate gives users more fantastic arbitrage space and
+                  motivation to purchase RPPA.
+                </p>
+                <div class="offset-sm text-start">
+                  <button class="btn">Bond</button>
+                </div>
+              </div>
+              <div class="col-10 col-sm-8 col-lg-6 col-xxl-7 text-center">
+                <img
+                  class="mt-xxl-5"
+                  src="assets/img/background/bond-chart.png"
+                  alt=""
+                  width="500"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Staking section end -->
+
+      <!-- Ecosystem section start  -->
+
+      <section class="ecosystem">
+        <div class="row">
+          <div class="col-lg-12 mt-5">
+            <div class="section-title">
+              <h2 class="text-center">Building a Privacy Ecosystem</h2>
+            </div>
+          </div>
+        </div>
+        <div class="rppa-box-section">
+          <div class="container">
+            <div class="row row-30 align-items-center">
+              <div class="col-xl-4 col-xxl-6 d-none d-xl-block">
+                <img
+                  class="ms-xxl-2"
+                  src="assets/img/background/crypto-wallet.png"
+                  alt=""
+                  width="549"
+                  height="597"
+                  loading="lazy"
+                />
+              </div>
+              <div class="col-lg-10 col-xl-8 col-xxl-6 pb-xxl-2">
+                <div class="d-sm-flex align-items-sm-center">
+                  <p class="mt-sm-0">
+                    Based on zks (zk-snark is a crypto-proof technology that can
+                    hide important blockchain transaction data and ensure that
+                    sensitive information, such as senders, receivers, amounts,
+                    etc., in the transaction, will not be publicly exposed), we
+                    are building a world The first privacy public chain
+                    platform, establishing a blockchain complete privacy
+                    ecosystem based on the privacy public chain.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="row g-3">
+          
+                      <div class="col-lg-3">
+                        <article class="blurb blurb-boxed">
+                          <div class="media media-sm flex-column">
+                            <div class="media-left">
+                              <div class="blurb-embed">
+                                <span
+                                  class="icon icon-round icon-md icon-style-3"
+                                >
+                                  <img
+                                    src="assets/img/icons/lock.svg"
+                                    alt="icon "
+                                  />
+                                </span>
+                              </div>
+                            </div>
+                            <div class="media-body">
+                              <div class="blurb-title h6">
+                                Privacy Crypto Wallet
+                              </div>
+                            </div>
+                          </div>
+                        </article>
+                      </div>
+                      <div class="col-lg-3">
+                        <article class="blurb blurb-boxed">
+                          <div class="media media-sm flex-column">
+                            <div class="media-left">
+                              <div class="blurb-embed">
+                                <span
+                                  class="icon icon-round icon-md icon-style-3"
+                                >
+                                  <img
+                                    src="assets/img/icons/hardware.svg"
+                                    alt="icon "
+                                  />
+                                </span>
+                              </div>
+                            </div>
+                            <div class="media-body">
+                              <div class="blurb-title h6">
+                                Privacy Hardware Wallet
+                              </div>
+                            </div>
+                          </div>
+                        </article>
+                      </div>
+                      <div class="col-lg-3">
+                        <article class="blurb blurb-boxed">
+                          <div class="media media-sm flex-column">
+                            <div class="media-left">
+                              <div class="blurb-embed">
+                                <span
+                                  class="icon icon-round icon-md icon-style-3"
+                                >
+                                  <img
+                                    src="assets/img/icons/transfer.svg"
+                                    alt="icon "
+                                  />
+                                </span>
+                              </div>
+                            </div>
+                            <div class="media-body">
+                              <div class="blurb-title h6">
+                                Privacy Transfer System
+                              </div>
+                            </div>
+                          </div>
+                        </article>
+                      </div>
+                      <div class="col-lg-3">
+                        <article class="blurb blurb-boxed">
+                          <div class="media media-sm flex-column">
+                            <div class="media-left">
+                              <div class="blurb-embed">
+                                <span
+                                  class="icon icon-round icon-md icon-style-3"
+                                >
+                                  <img
+                                    src="assets/img/icons/crosschain.svg"
+                                    alt="icon "
+                                  />
+                                </span>
+                              </div>
+                            </div>
+                            <div class="media-body">
+                              <div class="blurb-title h6">
+                                Privacy Cross-Chain 
+                              </div>
+                            </div>
+                          </div>
+                        </article>
+                      </div>
+                      <div class="col-lg-3">
+                        <article class="blurb blurb-boxed">
+                          <div class="media media-sm flex-column">
+                            <div class="media-left">
+                              <div class="blurb-embed">
+                                <span
+                                  class="icon icon-round icon-md icon-style-3"
+                                >
+                                  <img
+                                    src="assets/img/icons/computer.svg"
+                                    alt="icon "
+                                  />
+                                </span>
+                              </div>
+                            </div>
+                            <div class="media-body">
+                              <div class="blurb-title h6">
+                                Privacy Decentralized Exchange
+                              </div>
+                            </div>
+                          </div>
+                        </article>
+                      </div>
+                      <div class="col-lg-3">
+                        <article class="blurb blurb-boxed">
+                          <div class="media media-sm flex-column">
+                            <div class="media-left">
+                              <div class="blurb-embed">
+                                <span
+                                  class="icon icon-round icon-md icon-style-3"
+                                >
+                                  <img
+                                    src="assets/img/icons/stableTausd.svg"
+                                    alt="icon "
+                                  />
+                                </span>
+                              </div>
+                            </div>
+                            <div class="media-body">
+                              <div class="blurb-title h6">
+                                Privacy Stablecoin A
+                              </div>
+                            </div>
+                          </div>
+                        </article>
+                      </div>
+                      <div class="col-lg-3">
+                        <article class="blurb blurb-boxed">
+                          <div class="media media-sm flex-column">
+                            <div class="media-left">
+                              <div class="blurb-embed">
+                                <span
+                                  class="icon icon-round icon-md icon-style-3"
+                                >
+                                  <img
+                                    src="assets/img/icons/magnify.svg"
+                                    alt="icon "
+                                  />
+                                </span>
+                              </div>
+                            </div>
+                            <div class="media-body">
+                              <div class="blurb-title h6">
+                                Privacy Smart Contract
+                              </div>
+                            </div>
+                          </div>
+                        </article>
+                      </div>
+                      <div class="col-lg-3">
+                        <article class="blurb blurb-boxed">
+                          <div class="media media-sm flex-column">
+                            <div class="media-left">
+                              <div class="blurb-embed">
+                                <span
+                                  class="icon icon-round icon-md icon-style-3"
+                                >
+                                  <img
+                                    src="assets/img/icons/token.svg"
+                                    alt="icon "
+                                  />
+                                </span>
+                              </div>
+                            </div>
+                            <div class="media-body">
+                              <div class="blurb-title h6">
+                                Privacy Token ZRC-20
+                              </div>
+                            </div>
+                          </div>
+                        </article>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+      </section>
+      <!-- Ecosystem section end -->
+
+      <!-- Faq section start  -->
+
+      <section class="section section-lg section-one-screen">
+        <div class="container">
+          <div class="section-title">
+            <h2 class="text-center">
+              Create a privacy-anonymous stablecoin A based on RPPA to build a
+              Web3 financial ecosystem
+            </h2>
+            <p>
+              A combines blockchain technology with the traditional financial
+              system to introduce a new concept. It serves as a bridge
+              connecting the entire financial ecosystem and provides a
+              foundational infrastructure and more innovative possibilities for
+              numerous financial businesses. In terms of its algorithm
+              mechanism, to maintain the stability of its value, each A minted
+              will be transferred from the national treasury in an equivalent
+              value of USDT into the reserve pool, which is used to support the
+              value of A and ensure its stability. Based on A, a global
+              integrated financial autonomous system is constructed, which
+              includes:
+            </p>
+          </div>
+          <div class="row row-offset-sm row-30 accordion">
+            <div class="col-lg-6">
+              <article class="accordion-item">
+                <button class="accordion-head">
+                  <span class="accordion-title h5"> Loan Aggrement</span>
+                  <span class="accordion-icon">
+                    <span
+                      class="icon icon-circle icon-sm icon-style-2 bi bi-plus"
+                    ></span>
+                  </span>
+                </button>
+                <div class="accordion-body">
+                  <div class="accordion-text"></div>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-6">
+              <article class="accordion-item">
+                <button class="accordion-head">
+                  <span class="accordion-title h5">
+                    Perpetual Contracts and Second Contracts</span
+                  >
+                  <span class="accordion-icon">
+                    <span
+                      class="icon icon-circle icon-sm icon-style-2 bi bi-plus"
+                    ></span>
+                  </span>
+                </button>
+                <div class="accordion-body">
+                  <div class="accordion-text"></div>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-6">
+              <article class="accordion-item">
+                <button class="accordion-head">
+                  <span class="accordion-title h5">Gateway Pool</span>
+                  <span class="accordion-icon">
+                    <span
+                      class="icon icon-circle icon-sm icon-style-2 bi bi-plus"
+                    ></span>
+                  </span>
+                </button>
+                <div class="accordion-body">
+                  <div class="accordion-text"></div>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-6">
+              <article class="accordion-item">
+                <button class="accordion-head">
+                  <span class="accordion-title h5"
+                    >Coin Deposit Financial Management Agreement</span
+                  >
+                  <span class="accordion-icon">
+                    <span
+                      class="icon icon-circle icon-sm icon-style-2 bi bi-plus"
+                    ></span>
+                  </span>
+                </button>
+                <div class="accordion-body">
+                  <div class="accordion-text"></div>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-6">
+              <article class="accordion-item">
+                <button class="accordion-head">
+                  <span class="accordion-title h5">A Payment</span>
+                  <span class="accordion-icon">
+                    <span
+                      class="icon icon-circle icon-sm icon-style-2 bi bi-plus"
+                    ></span>
+                  </span>
+                </button>
+                <div class="accordion-body">
+                  <div class="accordion-text"></div>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-6">
+              <article class="accordion-item">
+                <button class="accordion-head">
+                  <span class="accordion-title h5"
+                    >Financial Trading Plateform</span
+                  >
+                  <span class="accordion-icon">
+                    <span
+                      class="icon icon-circle icon-sm icon-style-2 bi bi-plus"
+                    ></span>
+                  </span>
+                </button>
+                <div class="accordion-body">
+                  <div class="accordion-text"></div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Faq section end -->
+
+      <!-- Footer section start  -->
+      <footer class="RPPA-box-section footer-section mb-2">
+        <div class="container">
+          <div class="footerlogo"></div>
+          <div class="row">
+            <div class="col-lg-4 mb-3">
+              <div>
+                <a href="/"
+                  ><img
+                    src="assets/img/rppatoken-logo.png"
+                    class="footer-logo"
+                    alt=" logo"
+                /></a>
+                <p class="bigger mt-4">
+                  The DeFi 3.0 protocol based on the algorithmic non-stable
+                  currency RPPA aims to build the world's first private and
+                  anonymous stablecoin payment ecosystem, set a global financial
+                  benchmark, and guide future economic development. ORIGIN
+                  achieves stable and predictable currency issuance through
+                  advanced algorithmic technology.
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-3 mb-3">
+              <h5 class="">Navigation</h5>
+              <ul class="footer-list mt-4">
+                <li><a href="/">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="bond.html">Bond</a></li>
+                <li><a href="stake.html">Stake</a></li>
+                <li><a href="longtermstake.html">Long Term Stake</a></li>
+                <li><a href="reward-pool.html">Reward Pool</a></li>
+                <li><a href="mint.html">Mint</a></li>
+              </ul>
+            </div>
+            <div class="col-lg-2 mb-3">
+              <h5 class="">Social Media</h5>
+              <ul class="list list-social">
+                <li class="list-social-item">
+                  <a
+                    class="icon icon-circle icon-md icon-style-1 bi bi-facebook"
+                    href="#"
+                  ></a>
+                </li>
+                <li class="list-social-item">
+                  <a
+                    class="icon icon-circle icon-md icon-style-1 bi bi-twitter"
+                    href="#"
+                  ></a>
+                </li>
+                <li class="list-social-item">
+                  <a
+                    class="icon icon-circle icon-md icon-style-1 bi bi-linkedin"
+                    href="#"
+                  ></a>
+                </li>
+                <li class="list-social-item">
+                  <a
+                    class="icon icon-circle icon-md icon-style-1 bi bi-instagram"
+                    href="#"
+                  ></a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-lg-3">
+              <h5 class="">Support</h5>
+              <div class="suport mt-4">
+                <ul class="flex-column d-flex gap-1">
+                  <li><span>Phone: </span><a href="#">+91 1800012345</a></li>
+                  <li>
+                    <span>Email: </span
+                    ><a href="#">suportrppatoken@gmail.com</a>
+                  </li>
+                  <li><span>Address: </span><a href="#">xyz</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div
+            class="offset-sm border-top justify-content-center d-flex flex-wrap align-items-center"
+          >
+            <span class="text-300 small text-muted mt-2"
+              >Copyright © 2025 RPPAToken. All rights reserved.</span
+            >
+          </div>
+        </div>
+      </footer>
+      <!-- Footer section end -->
+    </div>
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/swiper.js"></script>
+ 
+
+  </body>
+</html>

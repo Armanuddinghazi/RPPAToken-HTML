@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPPAToken</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/font.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/app.css" />
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  </head>
+  <body>
+    <div class="page animated">
+      <!-- Header section start  -->
+      <header class="rd-navbar-wrap">
+        <nav class="rd-navbar rd-navbar-original rd-navbar-fullwidth">
+          <div class="navbar-container">
+            <div class="navbar-cell">
+              <div class="navbar-panel">
+                <button class="navbar-switch"></button>
+                <div class="navbar-logo">
+                  <a href="#" class="navbar-logo-link" to="/">
+                    <img
+                      class="navbar-logo-default"
+                      src="assets/img/rppatoken-logo.png"
+                      alt="RPPAToken"
+                      loading="lazy"
+                    />
+                    <img
+                      class="nav-logo"
+                      src="assets/img/rppatoken-logo.png"
+                      alt="RPPAToken"
+                      loading="lazy"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="navbar-spacer"></div>
+                 <div class="navbar-cell navbar-sidebar">
+              <ul
+                class="navbar-navigation rd-navbar-nav mobile-menunav fullpage-navigation"
+              >
+                <li
+                  class="navbar-navigation-root-item active rd-navbar--has-dropdown rd-navbar-submenu"
+                >
+                  <a class="navbar-navigation-root-link" href="#home">
+                   Reward Pool
+                    <span class="text-white fw-bold"
+                      ><i class="bi bi-chevron-down"></i
+                    ></span>
+                  </a>
+                  <span class="rd-navbar-submenu-toggle"></span>
+                  <ul class="navbar-navigation-dropdown rd-navbar-dropdown">
+                    <li class="navbar-navigation-dropdown-item ">
+                      <a href="/" class="navbar-navigation-dropdown-link"
+                        >Home</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item">
+                      <a href="dashboard.html" class="navbar-navigation-dropdown-link"
+                        >Dashboard</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item">
+                      <a href="stake.html" class="navbar-navigation-dropdown-link"
+                        >Stake</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item ">
+                      <a href="longtermstake.html" class="navbar-navigation-dropdown-link"
+                        >Long Term Stake</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item">
+                      <a href="bond.html" class="navbar-navigation-dropdown-link"
+                        >Bond</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item">
+                      <a href="longtermipbond.html" class="navbar-navigation-dropdown-link"
+                        >Long-term LP Bond</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item active">
+                      <a href="reward-pool.html" class="navbar-navigation-dropdown-link"
+                        >Reward Pool</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item">
+                      <a href="mint.html" class="navbar-navigation-dropdown-link"
+                        >Mint</a
+                      >
+                    </li>
+                    <li class="navbar-navigation-dropdown-item">
+                      <a href="swap.html" class="navbar-navigation-dropdown-link"
+                        >Swap</a
+                      >
+                    </li>
+                  </ul>
+                </li>
+                <li class="navbar-navigation-root-item">
+                  <a class="navbar-navigation-root-link" href="#">
+                    <span class="badge bg-success px-1 rounded-5">Buy</span>
+                  </a>
+                </li>
+              </ul>
+
+              <li
+                class="navbar-navigation-root-item rd-navbar--has-dropdown rd-navbar-submenu"
+                data-menuanchor=""
+              >
+                <a class="icon icon-circle selected-img icon-md icon-style-1" href="#">
+                  <img
+                    src="assets/img/flags/icon-flag1.svg"
+                    width="25"
+                    alt="flag"
+                  />
+                </a>
+                <span class="rd-navbar-submenu-toggle"></span>
+                <ul
+                  class="navbar-navigation-dropdown rd-navbar-dropdown flag-dropdown"
+                >
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag1.svg"
+                        width="25"
+                        alt="flag"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag2.svg"
+                        width="25"
+                        alt="flag"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag3.svg"
+                        width="25"
+                        alt="flag"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag4.svg"
+                        width="25"
+                        alt="flag"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag5.svg"
+                        width="25"
+                        alt="flag"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag6.svg"
+                        width="25"
+                        alt="flag"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag7.svg"
+                        width="25"
+                        alt="flag"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag8.svg"
+                        width="25"
+                        alt="flag"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag9.svg"
+                        width="25"
+                        alt="flag"
+                      />
+                    </a>
+                  </li>
+                  <li class="navbar-navigation-dropdown-item mb-1">
+                    <a
+                      href="#"
+                      class="btn-icon icon icon-round icon-md icon-primary icon-style-3"
+                    >
+                      <img
+                        src="assets/img/flags/icon-flag10.svg"
+                        width="25"
+                        alt="flag"
+                      />
+                    </a>
+                  </li>
+                </ul>
+              </li>
+            </div>
+            <div class="navbar-cell">
+              <div class="navbar-subpanel">
+                <div class="navbar-subpanel-item">
+                  <button
+                    class="navbar-button navbar-info-button mdi-dots-vertical"
+                  ></button>
+                  <div class="navbar-info">
+                    <button class="btn btn-sm">Connect Wallet</button>
+                    <!-- <ConnectButton id="connectbtn" class="btn btn-sm" /> -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </header>
+      <!-- Header section end  -->
+
+      <!-- Reward pool section start  -->
+      <section class="reward-pool">
+                <div class="container">
+                    <div class="main-box-wrapper w-70 ms-auto me-auto">
+                        <div class="reward-box mb-3 ">
+                            <div class="d-flex justify-content-between  ">
+                                <div class='stake-header'>
+                                    <h6 class=''>Hourly Reward</h6>
+                                </div>
+                                <div class='stake-header '>
+                                    <h6 class='mb-0'><p class='small mb-0' style=" color: #efd659">Distance to draw amount: <span>$14669.48</span></p></h6>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-12 mb-3" >
+                                    <div class='m-auto'>
+                                        <h1 class='text-center'>$000,00</h1>
+                                        <p class='small'>Notice:
+                                            When the Bonus Pool Amount Reaches 00,000 USDT, all buy order hashes with a Transaction Amount of more than 100 USDT in the last 2 hours will be entered into the Bonus Pool Database, and 10 transaction hashes will be randomly selected as the Period's Winners.</p>
+                                        <p class='small' style="color: #efd659" >
+                                            The lottery will be drawn when the Prize Pool Amount reaches 00,000 USDT.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-12 mb-3">
+                                    <div class="reward-image d-flex align-items-center 
+                                    justify-content-center">
+                                        <img src="assets/img/background/usdt-bg.jpg" class='rounded-5' alt="USDT image" />
+                                    </div>
+                                </div>
+                                <div class="col-lg-12  mb-4">
+                                    <div class="d-flex reward-btn-box justify-content-evenly align-items-center">
+                                        <button class="btn btn-sm reward-btn">No Rewards Yet</button>
+                                        <a href="swap.html"><button class="btn btn-sm mt-0 reward-btn">Join Lucky Hash</button></a>
+                                    </div>
+                                </div>
+                                <div class="col-lg-12 ">
+                                    <div class="d-flex justify-content-around align-items-center">
+                                        <button class="share-btn">
+                                            <span class="text">Share with friends</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+      <!-- Reward pool section end -->
+
+            <!-- Footer section start  -->
+        <footer class="RPPA-box-section footer-section mb-2 ">
+                <div class="container">
+                    <div class="footerlogo">
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-4 mb-3">
+                            <div>
+                               <a href="/"><img src="assets/img/rppatoken-logo.png" class='footer-logo' alt=" logo" /></a>
+                                <p class="bigger mt-4">
+                                    The DeFi 3.0 protocol based on the algorithmic non-stable currency RPPA aims to build the world's first private and anonymous stablecoin payment ecosystem, set a global financial benchmark, and guide future economic development. ORIGIN achieves stable and predictable currency issuance through advanced algorithmic technology.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 mb-3">
+                            <h5 class=''>Navigation</h5>
+                            <ul class='footer-list mt-4'>
+                                <li><a href="/">Home</a></li>
+                                <li><a href="dashboard.html">Dashboard</a></li>
+                                <li><a href="bond.html">Bond</a></li>
+                                <li><a href="stake.html">Stake</a></li>
+                                <li><a href="longtermstake.html">Long Term Stake</a></li>
+                                <li><a href="reward-pool.html">Reward Pool</a></li>
+                                <li><a href="mint.html">Mint</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-2 mb-3">
+                            <h5 class=''>Social Media</h5>
+                            <ul class="list list-social ">
+                                <li class="list-social-item"><a class="icon icon-circle icon-md icon-style-1 bi bi-facebook" href="#"></a></li>
+                                <li class="list-social-item"><a class="icon icon-circle icon-md icon-style-1 bi bi-twitter" href="#"></a></li>
+                                <li class="list-social-item"><a class="icon icon-circle icon-md icon-style-1 bi bi-linkedin" href="#"></a></li>
+                                <li class="list-social-item"><a class="icon icon-circle icon-md icon-style-1 bi bi-instagram" href="#"></a></li>
+                            </ul>
+                        </div>
+                            <div class="col-lg-3">
+                            <h5 class=''>Support</h5>
+                            <div class="suport mt-4">
+                               <ul class='flex-column d-flex gap-1'>
+                                <li><span>Phone: </span><a href="#">+91 1800012345</a></li>
+                                <li><span>Email: </span><a href="#">suportrppatoken@gmail.com</a></li>
+                                <li><span>Address: </span><a href="#">xyz</a></li>
+                               </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="offset-sm border-top  justify-content-center d-flex flex-wrap align-items-center">
+                        <span class="text-300 small text-muted mt-2">Copyright © 2025 RPPAToken. All rights reserved.</span></div>
+                </div>
+
+            </footer>
+      <!-- Footer section end -->
+    </div>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
